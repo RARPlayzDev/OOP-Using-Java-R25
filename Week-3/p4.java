@@ -1,40 +1,28 @@
-import java.util.Scanner;
-
-class ThisFinalizeDemo
-{
+class Student {
+    int rollno;
     String name;
 
-    ThisFinalizeDemo(String name)
-    {
+    Student(int rollno, String name) {
+        this.rollno = rollno;
         this.name = name;
     }
 
-    void display()
-    {
-        System.out.println("Name: " + this.name);
+    void display() {
+        System.out.println("Roll Number: " + rollno);
+        System.out.println("Name: " + name);
     }
 
-    @Override
-    @SuppressWarnings("removal")
-    protected void finalize() throws Throwable
-    {
-        System.out.println("finalize() called for " + name);
-        super.finalize();
+    protected void finalize() {
+        System.out.println("Object is destroyed");
     }
 }
+public class p4 {
+    public static void main(String[] args) {
+        Student s1 = new Student(101, "Karthik");
 
-public class p4
-{
-    public static void main(String[] args)
-    {
-        Scanner sc = new Scanner(System.in);
+        s1.display();
 
-        System.out.print("Enter a name: ");
-        ThisFinalizeDemo object = new ThisFinalizeDemo(sc.nextLine());
-        object.display();
-        sc.close();
-
-        object = null;
+        s1 = null;
         System.gc();
     }
 }
