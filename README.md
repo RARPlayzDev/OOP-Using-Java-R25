@@ -1,27 +1,70 @@
-# OOP Using Java · R25
+<div align="center">
 
-A growing collection of Java examples for the MVSR R25 OOP lab syllabus and topics explored beyond the lab. Weekly folders contain lab programs; other folders are for topic-based programs created separately.
+# ☕ OOP Using Java
 
-## Repository map
+### MVSR · R25
 
-### Weekly lab programs
+**Learn the lab. Explore beyond it. Keep everything in one place.**
 
-Each week's folder contains its lab programs. Program numbering in the syllabus may be different from the local filenames.
+Weekly syllabus programs alongside Java and OOP projects created with friends.
 
-| Folder | Topics |
+</div>
+
+---
+
+## 🧭 Find your way around
+
+| Section | What you'll find |
 | --- | --- |
-| [`Week-1/`](Week-1/) | Java basics, operators, arrays, searching, and simple input/output |
-| [`Week-2/`](Week-2/) | Arrays of objects, method overloading, `static`, student input and grades, switch-case calculator, and widening conversion |
-| [`Week-3/`](Week-3/) | Constructors, constructor overloading, passing and returning objects, `this`, and `finalize()` |
-| [`Week-4/`](Week-4/) | String methods, `StringBuffer` and `StringBuilder`, stacks, `StringTokenizer`, and `Scanner` |
+| 📚 [Weekly labs](#-weekly-labs) | Programs organized by lab week |
+| 🧩 [Topic projects](#-topic-projects) | Standalone examples beyond the weekly labs |
+| ▶️ [Run a program](#️-run-a-program) | Compile and launch a Java file |
 
-### Topic-based programs
+## 📚 Weekly labs
 
-Folders outside the weekly lab series hold separate programs organized around Java/OOP topics. For example, [`Inheritance/`](Inheritance/) contains inheritance examples. These topic folders can grow independently of the lab syllabus.
+These folders follow the R25 lab sequence. Program filenames restart in each week, so `Week-3/p1.java` is separate from `Week-2/p1.java`.
 
-## Compile and run a program
+<details>
+<summary><strong>Week 1</strong> · Java fundamentals</summary>
+<br>
 
-Install a JDK, open a terminal in the folder containing the program, then compile and run it. For example:
+Operators, arrays, searching, and basic input/output.
+</details>
+
+<details>
+<summary><strong>Week 2</strong> · Objects, methods, and control flow</summary>
+<br>
+
+Arrays of objects, method overloading, the <code>static</code> keyword, student records and grades, a switch-case calculator, and widening conversion.
+</details>
+
+<details>
+<summary><strong>Week 3</strong> · Constructors and objects</summary>
+<br>
+
+Constructors, constructor overloading, passing and returning objects, <code>this</code>, and <code>finalize()</code>.
+</details>
+
+<details>
+<summary><strong>Week 4</strong> · Strings and collections</summary>
+<br>
+
+String methods, <code>StringBuffer</code>, <code>StringBuilder</code>, stacks, <code>StringTokenizer</code>, and <code>Scanner</code>.
+</details>
+
+## 🧩 Topic projects
+
+Not everything here is a lab submission. Standalone folders are for topics and experiments that we work on separately, and can grow beyond the syllabus.
+
+| Folder | Topic |
+| --- | --- |
+| [`Inheritance/`](Inheritance/) | Inheritance examples |
+
+More topic folders can be added here as the collection grows.
+
+## ▶️ Run a program
+
+Install a JDK, open a terminal at the repository root, and compile a program from its week folder:
 
 ```text
 cd Week-4
@@ -29,6 +72,6 @@ javac p1.java
 java p1
 ```
 
-Replace `Week-4` and `p1` with the folder and filename for the program you want to run. Many programs read values from the keyboard using `Scanner`.
+Change the folder and filename to run a different example. Programs that need keyboard input read it with `Scanner`.
 
-> **Note:** Week-3 `p4` demonstrates `finalize()` because it is part of the lab exercise. `finalize()` is deprecated in modern Java and the JVM does not guarantee when—or whether—it will run.
+> **Heads-up:** Week-3 `p4` demonstrates `finalize()` for the lab. It is deprecated in modern Java, and the JVM does not guarantee when—or whether—it will run.
