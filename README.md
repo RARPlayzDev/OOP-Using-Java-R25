@@ -1,23 +1,34 @@
-# OOP Using Java - R25
+# OOP Using Java · R25
 
-Java lab programs organized by week.
+A growing collection of Java examples for the MVSR R25 OOP lab syllabus and topics explored beyond the lab. Weekly folders contain lab programs; other folders are for topic-based programs created separately.
 
-## Project structure
+## Repository map
 
-- `Week-1/` - Introductory Java programs covering operators, arrays, searching, and simple input/output.
-- `Week-2/` - `p1` demonstrates an array of student objects; `p2` demonstrates an array of employee objects; `p3` demonstrates method overloading; `p4` demonstrates the `static` keyword; `p5` reads and displays one student's details; `p6` reads and displays multiple students using loops; `p7` assigns grades based on marks; `p8` is a switch-case calculator; `p9` demonstrates widening type conversion.
-- `Week-3/` - `p1` demonstrates constructors; `p2` demonstrates constructor overloading; `p3` demonstrates passing and returning objects; `p4` demonstrates `this` and `finalize()`.
+### Weekly lab programs
 
-## Compile and run
+Each week's folder contains its lab programs. Program numbering in the syllabus may be different from the local filenames.
 
-Install a JDK and open a terminal in the folder containing the program. For example, to run Week-3 program `p1`:
+| Folder | Topics |
+| --- | --- |
+| [`Week-1/`](Week-1/) | Java basics, operators, arrays, searching, and simple input/output |
+| [`Week-2/`](Week-2/) | Arrays of objects, method overloading, `static`, student input and grades, switch-case calculator, and widening conversion |
+| [`Week-3/`](Week-3/) | Constructors, constructor overloading, passing and returning objects, `this`, and `finalize()` |
+| [`Week-4/`](Week-4/) | String methods, `StringBuffer` and `StringBuilder`, stacks, `StringTokenizer`, and `Scanner` |
+
+### Topic-based programs
+
+Folders outside the weekly lab series hold separate programs organized around Java/OOP topics. For example, [`Inheritance/`](Inheritance/) contains inheritance examples. These topic folders can grow independently of the lab syllabus.
+
+## Compile and run a program
+
+Install a JDK, open a terminal in the folder containing the program, then compile and run it. For example:
 
 ```text
-cd Week-3
+cd Week-4
 javac p1.java
 java p1
 ```
 
-Replace `p1` with the desired program name. Programs that request values read them from standard input using `Scanner`.
+Replace `Week-4` and `p1` with the folder and filename for the program you want to run. Many programs read values from the keyboard using `Scanner`.
 
-`finalize()` is deprecated in modern Java and its execution is not guaranteed by the JVM; it is included in Week-3 `p4` for the lab exercise.
+> **Note:** Week-3 `p4` demonstrates `finalize()` because it is part of the lab exercise. `finalize()` is deprecated in modern Java and the JVM does not guarantee when—or whether—it will run.
