@@ -1,77 +1,45 @@
-<div align="center">
+# OOP Using Java — R25
 
-# ☕ OOP Using Java
+An evolving collection of Java lab programs and topic-based learning projects. Weekly folders follow the MVSR R25 lab sequence; additional folders can be used for examples and projects that explore Java beyond the prescribed labs.
 
-### MVSR · R25
+## Repository contents
 
-**Learn the lab. Explore beyond it. Keep everything in one place.**
-
-Weekly syllabus programs alongside Java and OOP projects created with friends.
-
-</div>
-
----
-
-## 🧭 Find your way around
-
-| Section | What you'll find |
+| Folder | Coverage |
 | --- | --- |
-| 📚 [Weekly labs](#-weekly-labs) | Programs organized by lab week |
-| 🧩 [Topic projects](#-topic-projects) | Standalone examples beyond the weekly labs |
-| ▶️ [Run a program](#️-run-a-program) | Compile and launch a Java file |
+| [`Week-1/`](Week-1/) | Java fundamentals, operators, arrays, searching, and basic input/output |
+| [`Week-2/`](Week-2/) | Objects, overloading, `static`, student records and grades, switch-case calculator, and widening conversion |
+| [`Week-3/`](Week-3/) | Constructors, constructor overloading, passing and returning objects, `this`, and `finalize()` |
+| [`Week-4/`](Week-4/) | String methods, `StringBuffer`, `StringBuilder`, stacks, and `StringTokenizer` |
+| [`Week-5/`](Week-5/) | Inheritance: single, multilevel, and hierarchical inheritance; `super` |
+| `topic folders/` | Future standalone lessons and projects organized by topic |
 
-## 📚 Weekly labs
+Program names such as `p1.java` restart within each week. For example, `Week-2/p1.java` and `Week-3/p1.java` are separate programs.
 
-These folders follow the R25 lab sequence. Program filenames restart in each week, so `Week-3/p1.java` is separate from `Week-2/p1.java`.
+## Getting started
 
-<details>
-<summary><strong>Week 1</strong> · Java fundamentals</summary>
-<br>
-
-Operators, arrays, searching, and basic input/output.
-</details>
-
-<details>
-<summary><strong>Week 2</strong> · Objects, methods, and control flow</summary>
-<br>
-
-Arrays of objects, method overloading, the <code>static</code> keyword, student records and grades, a switch-case calculator, and widening conversion.
-</details>
-
-<details>
-<summary><strong>Week 3</strong> · Constructors and objects</summary>
-<br>
-
-Constructors, constructor overloading, passing and returning objects, <code>this</code>, and <code>finalize()</code>.
-</details>
-
-<details>
-<summary><strong>Week 4</strong> · Strings and collections</summary>
-<br>
-
-String methods, <code>StringBuffer</code>, <code>StringBuilder</code>, stacks, <code>StringTokenizer</code>, and <code>Scanner</code>.
-</details>
-
-## 🧩 Topic projects
-
-Not everything here is a lab submission. Standalone folders are for topics and experiments that we work on separately, and can grow beyond the syllabus.
-
-| Folder | Topic |
-| --- | --- |
-| [`Inheritance/`](Inheritance/) | Inheritance examples |
-
-More topic folders can be added here as the collection grows.
-
-## ▶️ Run a program
-
-Install a JDK, open a terminal at the repository root, and compile a program from its week folder:
+Install a JDK and confirm that `java` and `javac` are available in your terminal:
 
 ```text
-cd Week-4
-javac p1.java
-java p1
+java -version
+javac -version
 ```
 
-Change the folder and filename to run a different example. Programs that need keyboard input read it with `Scanner`.
+Compile and run one program from its folder. For example:
 
-> **Heads-up:** Week-3 `p4` demonstrates `finalize()` for the lab. It is deprecated in modern Java, and the JVM does not guarantee when—or whether—it will run.
+```text
+cd Week-2
+javac p5.java
+java p5
+```
+
+Replace the folder and program name with the example you want to run. Many programs prompt for keyboard input using `Scanner`. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for guidance on compiling examples and proposing changes.
+
+## Contributing
+
+Contributions that improve explanations, examples, correctness, accessibility, and project organization are welcome. Before starting substantial work, check the existing repository content and open issues to avoid duplication.
+
+Please read the [contribution guide](CONTRIBUTING.md) before submitting a change. It covers folder and file naming, documentation expectations, testing, and pull requests.
+
+## Compatibility note
+
+Week-3 `p4` demonstrates `finalize()` for a lab exercise. Java deprecates finalization, and the JVM does not guarantee when—or whether—it will execute. It should not be used for resource management in new code.
