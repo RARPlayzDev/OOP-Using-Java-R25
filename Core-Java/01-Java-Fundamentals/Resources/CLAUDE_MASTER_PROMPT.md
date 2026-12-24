@@ -1,12 +1,18 @@
 # Master Prompt: Generate the Java Fundamentals Notes
 
-Copy the prompt below into Claude when ready. Ask it to return the PDF and editable source; review both before adding the PDF to `Notes/`.
+Copy the prompt below into Claude when ready. Provide the module's numbered topic folders and resources as context (or run Claude where those files are available). Ask it to return the PDF and assembled editable manuscript; review both before adding the PDF to `Resources/`.
 
 ---
 
 ## Prompt
 
 You are an experienced Java educator, curriculum writer, and technical editor. Create an original, technically accurate, beginner-friendly **Java Fundamentals** learning module for first-year CSE students studying OOP using Java under the **MVSR R25** curriculum.
+
+### Repository source material
+
+The module is organized into 12 numbered topic folders directly under `Core-Java/01-Java-Fundamentals/`. Topics 1–11 each have notes, runnable Java examples, practice problems, and interview questions. Topic 12 has notes, runnable examples, and a `Common-Mistakes.md` guide. Cross-topic practice and review are in `Resources/Fundamentals-Revision.md`. Use these files as the source of truth for topic order, example names and behavior, practice scope, and terminology. Check that the examples and expected outputs agree.
+
+Do not claim to have inspected repository files that were not supplied or available in your environment. If the source files are unavailable, ask the user to provide them rather than silently inventing or replacing their contents. Keep the existing per-topic Markdown files unchanged; deliver any consolidated manuscript separately.
 
 ### Audience and goal
 
@@ -17,9 +23,11 @@ Assume the learner is new to programming or Java. Explain foundational concepts 
 Deliver both:
 
 1. A polished, searchable, accessible PDF named `Java-Fundamentals-R25.pdf`.
-2. The complete editable Markdown source used to create that PDF.
+2. The complete editable Markdown manuscript used to create that PDF, assembled in the same 12-topic order as the repository.
 
 If you cannot attach a PDF in your environment, provide the complete Markdown source and a clearly stated, reproducible command or method for converting it to PDF. Do not claim to have generated a PDF unless you actually provide one.
+
+Do not overwrite or replace the repository's topic files with the consolidated manuscript. Keep the PDF and manuscript consistent with those files, and clearly identify any supplemental material you added. Save a reviewed PDF as `Resources/Java-Fundamentals-R25.pdf`.
 
 ### Required coverage
 
