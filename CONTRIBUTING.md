@@ -1,63 +1,64 @@
-# Contribution Guide
+# Contributing
 
-Thank you for helping improve this Java learning repository. Contributions should make examples easier to understand, verify, and maintain.
+Thanks for helping make this a useful Java resource for students. Contributions can improve lab examples, explanations, practice material, and projects beyond the syllabus.
 
-## Before you start
+## Start with the right scope
 
-1. Check the README, relevant week or topic folder, and open issues for existing work.
-2. For a substantial new module, project, or change in direction, open an issue first to agree on scope.
-3. Keep each pull request focused. Avoid renaming or reformatting unrelated programs.
+1. Check the README, relevant folders, and open issues before starting.
+2. Open or comment on an issue before a substantial module, project, or structural change.
+3. Keep a pull request focused; avoid unrelated renaming or formatting.
+4. Do not add the academic `Classwork/` section or duplicate the university lab program list in the broader learning modules.
 
-## Where content belongs
+## Put files in the right place
 
-- **Weekly lab programs:** use the appropriate `Week-N/` folder and preserve its established numbering. Do not renumber existing programs; use the next available filename unless the lab sequence specifies otherwise.
-- **Beyond-syllabus material:** place standalone lessons or projects in a clearly named topic folder (for example, `Collections/` or `Student-Management-System/`) rather than mixing them into a weekly lab.
-- Update the root README when adding a folder or a meaningful set of examples.
+- Keep syllabus programs in their existing `Week-N/` folder.
+- Do not renumber existing lab files. Use the next unused `pN.java` name where the weekly convention applies.
+- Put standalone lessons and projects in descriptive topic folders such as `Core-Java/`, `Advanced-Java/`, `DSA/`, or `Projects/`.
+- Update the relevant module README and root README when adding a substantial new area.
 
-## Java code requirements
+## Java example standards
 
-- Use a descriptive public class name that matches its `.java` filename.
-- Give helper classes distinct, meaningful names to reduce collisions between examples.
-- Keep examples focused on the concept they teach and runnable without unrelated programs.
-- Prefer clear names, consistent formatting, and standard Java APIs.
-- Read interactive input with `Scanner`; validate input when invalid values would make the example misleading or fail unexpectedly.
-- Close resources such as scanners, readers, writers, and streams when finished.
-- Avoid unexplained warnings, deprecated APIs, and external dependencies. If a lab specifically requires a deprecated API, identify the reason and its limitations.
-- Do not introduce a newer language feature or API without documenting the minimum JDK needed to run it.
-- Never commit credentials, private data, generated class files, or local machine configuration.
+- Make each example focused and runnable; use a public class name that matches its `.java` filename.
+- Give helper classes descriptive names to avoid collisions between examples.
+- Prefer standard Java APIs and readable code over clever shortcuts.
+- Use `Scanner` for console input when input is part of the exercise. Validate values when invalid input would make the example misleading.
+- Close files, streams, and other resources reliably. Prefer try-with-resources for `AutoCloseable` resources.
+- Surface errors with useful messages; do not silently swallow exceptions.
+- Do not add dependencies for examples that can reasonably use the JDK.
+- Document any minimum JDK requirement. Mark deprecated, preview, or legacy APIs and explain why they appear.
+- Never commit credentials, private data, generated `.class` files, or machine-specific settings.
 
-## Documentation requirements
+## Learning material and assets
 
-For a new or substantially revised program, include enough context for a learner to use it:
+- Explain concepts in original wording. Do not copy textbook chapters, paid course material, or other copyrighted text.
+- Cite authoritative documentation for version-sensitive or implementation-specific claims.
+- Include examples, expected output, common pitfalls, and exercises where they help the learner.
+- Keep PDFs accessible and searchable. When possible, include the editable Markdown or source used to produce them, plus citations and image attribution.
+- Use descriptive alt text for images. Only add the official MVSR logo to `assets/mvsr.png`; preserve its proportions and record its source or usage terms when known.
+- Do not publish personal information or photos without permission. Public GitHub profile avatars may be linked from their profile pages.
 
-- State the program's purpose and the concept being demonstrated.
-- Explain compile/run steps when they are not obvious from the repository conventions.
-- Include sample input and expected output for interactive programs.
-- Explain important decisions and non-obvious behavior without narrating every line.
-- Identify version requirements, limitations, and known deprecated behavior.
-- Link to authoritative references when external facts or APIs need further reading; do not copy copyrighted material.
+## Validate before submitting
 
-Keep prose accurate, concise, and beginner-friendly. Use Markdown headings and fenced code blocks consistently.
+Compile an example from its containing folder. For example:
 
-## Validate your changes
-
-Compile the program from its own folder. For example:
-
-```text
+```shell
 cd Week-2
 javac -Xlint:all p5.java
 java p5
 ```
 
-For interactive examples, provide representative input and confirm the displayed output. Also test relevant boundary or invalid inputs when the program handles them. If a change affects multiple programs, compile and test each affected program.
-
-If a test cannot be run because of a missing JDK, database, GUI environment, or other dependency, state that clearly in the pull request rather than claiming it passed.
+For interactive programs, try representative input and confirm the output. Test boundary cases for validation logic. If a change affects multiple files, test each affected program. State clearly if a check could not be run because of a missing JDK, database, GUI environment, or other dependency.
 
 ## Pull request checklist
 
-- [ ] The change has a clear purpose and does not duplicate existing material.
-- [ ] Files are in the appropriate folder and follow its naming conventions.
-- [ ] New or changed examples compile and have been run with representative input.
-- [ ] Documentation includes relevant sample input/output and version notes.
-- [ ] No generated files, secrets, or unrelated changes are included.
-- [ ] The pull request description summarizes the change and validation performed.
+- [ ] The change solves a clear problem and does not duplicate existing material.
+- [ ] Files follow the repository's folder and naming conventions.
+- [ ] Changed Java programs compile and have been run with representative input.
+- [ ] Documentation includes relevant setup, sample input/output, and version notes.
+- [ ] Assets are attributed where required and have useful alt text.
+- [ ] No generated files, secrets, or unrelated edits are included.
+- [ ] The pull request explains what changed and which checks were run.
+
+## Community expectations
+
+Be respectful, assume good intent, explain disagreements constructively, and welcome beginner questions. Keep feedback about the work—not the person—and help make the repository approachable to learners with different backgrounds and experience levels.
