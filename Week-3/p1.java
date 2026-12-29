@@ -1,9 +1,19 @@
-import java.util.Scanner;
-
 class ConstructorStudent
 {
     int rollNumber;
     String name;
+
+    ConstructorStudent()
+    {
+        rollNumber = 0;
+        name = "Not assigned";
+    }
+
+    ConstructorStudent(String name)
+    {
+        rollNumber = 0;
+        this.name = name;
+    }
 
     ConstructorStudent(int rollNumber, String name)
     {
@@ -22,18 +32,17 @@ public class p1
 {
     public static void main(String[] args)
     {
-        Scanner sc = new Scanner(System.in);
+        ConstructorStudent defaultStudent = new ConstructorStudent();
+        ConstructorStudent nameStudent = new ConstructorStudent("Anu");
+        ConstructorStudent fullStudent = new ConstructorStudent(101, "Ravi");
 
-        System.out.print("Enter roll number: ");
-        int rollNumber = sc.nextInt();
-        sc.nextLine();
+        System.out.println("Default constructor:");
+        defaultStudent.display();
 
-        System.out.print("Enter name: ");
-        String name = sc.nextLine();
+        System.out.println("\nOne-parameter constructor:");
+        nameStudent.display();
 
-        ConstructorStudent student = new ConstructorStudent(rollNumber, name);
-        student.display();
-
-        sc.close();
+        System.out.println("\nTwo-parameter constructor:");
+        fullStudent.display();
     }
 }
